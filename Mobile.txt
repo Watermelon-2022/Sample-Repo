@@ -1,0 +1,4 @@
+Device name : Pixel 6a
+Android version : 16
+Manufactured year : 2023
+Cameras : 12 MP Front & 13 MP Rear
