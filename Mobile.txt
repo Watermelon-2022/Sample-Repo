@@ -2,3 +2,5 @@ Device name : Pixel 6a
 Android version : 16
 Manufactured year : 2023
 Cameras : 12 MP Front & 13 MP Rear
+Camera features : Magic Eraser, Camouflage, Real Tonr, Face Unblur, Night Sight Enhancement.
+    
